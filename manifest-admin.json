@@ -1,0 +1,32 @@
+{
+  "id": "./admin.html",
+  "name": "Central de Controle — Acesso",
+  "short_name": "Controle",
+  "description": "Login e administração da Central de Controle",
+  "start_url": "./admin.html",
+  "scope": "./admin.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F294A",
+  "theme_color": "#0F294A",
+  "icons": [
+    {
+      "src": "./icones-login/icone-login-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icones-login/icone-login-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icones-login/icone-login-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
